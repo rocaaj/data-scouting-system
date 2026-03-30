@@ -124,9 +124,11 @@ def get_replacements(
     query_row = query_candidates.sort_values("Min", ascending=False).iloc[0]
     query_idx = query_row.name
     query_club = query_row["Squad"]
-    query_cluster = query_row.get("cluster_id", -1)
+    # Use cluster_label (string, globally unique after per-position prefixing e.g.
+    # "DF_0", "MF_2") rather than cluster_id (integer, reused across positions).
+    query_cluster_label = query_row.get("cluster_label", "")
 
-    print(f"\n  Query: {query_row['Player']} | {query_cluster=} | "
+    print(f"\n  Query: {query_row['Player']} | cluster={query_cluster_label} | "
           f"club={query_club} | age={query_row['age']:.1f}")
 
     # Similarity scores for this player against all others
@@ -143,8 +145,10 @@ def get_replacements(
     if exclude_same_club:
         candidates = candidates[candidates["Squad"] != query_club]
 
-    if same_cluster and query_cluster >= 0:
-        candidates = candidates[candidates["cluster_id"] == query_cluster]
+    # String equality on cluster_label — globally unique across all positions
+    # because labels are prefixed with position group (DF_0, MF_1, FW_2, GK_0).
+    if same_cluster and query_cluster_label:
+        candidates = candidates[candidates["cluster_label"] == query_cluster_label]
 
     if max_age is not None:
         candidates = candidates[candidates["age"] <= max_age]
