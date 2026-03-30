@@ -1,0 +1,4 @@
+model,rmse_log,mae_log,r2_log,rmse_eur_M,mae_eur_M,r2_eur
+Ridge Regression,1.017,0.7788,0.4328,14.53,7.49,0.4748
+Random Forest,1.0038,0.7866,0.4474,15.98,8.0,0.3646
+XGBoost (tuned),0.9757,0.7669,0.478,15.45,7.62,0.4056
