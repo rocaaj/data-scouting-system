@@ -1,31 +1,31 @@
 player_name,club,age,position,sub_position,cluster_label,similarity_score,market_value_euros,predicted_value,value_delta,showcase_role,query_player
-Ermedin Demirović,Stuttgart,27.2,FW,Centre-Forward,FW_1,0.9637753179841775,22000000.0,,,high_profile_attacker,Erling Haaland
-Moise Kean,Fiorentina,25.3,FW,Centre-Forward,FW_1,0.9563609497946259,45000000.0,,,high_profile_attacker,Erling Haaland
-Myron Boadu,Bochum,24.4,FW,Centre-Forward,FW_1,0.9548360610716731,5000000.0,,,high_profile_attacker,Erling Haaland
-Yoane Wissa,Brentford,28.7,FW,Centre-Forward,FW_1,0.9468653537664753,28000000.0,,,high_profile_attacker,Erling Haaland
-Ante Budimir,Osasuna,33.9,FW,Centre-Forward,FW_1,0.9207568920791146,3000000.0,5742251.5,-2742251.5,high_profile_attacker,Erling Haaland
-Jean-Philippe Mateta,Crystal Palace,27.9,FW,Centre-Forward,FW_1,0.9176254608449107,40000000.0,,,high_profile_attacker,Erling Haaland
-Serhou Guirassy,Dortmund,29.2,FW,Centre-Forward,FW_1,0.9136772806693946,40000000.0,,,high_profile_attacker,Erling Haaland
-Dušan Vlahović,Juventus,25.3,FW,Centre-Forward,FW_1,0.9026616815210311,35000000.0,,,high_profile_attacker,Erling Haaland
-Robert Lewandowski,Barcelona,36.8,FW,Centre-Forward,FW_1,0.902277657359904,15000000.0,,,high_profile_attacker,Erling Haaland
-Cristhian Stuani,Girona,38.6,FW,Centre-Forward,FW_1,0.900677406898754,900000.0,2170903.2,-1270903.2000000002,high_profile_attacker,Erling Haaland
-Hakan Çalhanoğlu,Inter,31.3,MF,Defensive Midfield,MF_2,0.9494843711380933,22000000.0,,,deep_lying_playmaker,Luka Modrić
-Thiago Almada,Lyon,24.1,MF,Left Winger,MF_2,0.8730778469000761,20000000.0,,,deep_lying_playmaker,Luka Modrić
-Nadiem Amiri,Mainz 05,28.6,MF,Central Midfield,MF_2,0.8726061363558306,17000000.0,,,deep_lying_playmaker,Luka Modrić
-Bruno Fernandes,Manchester Utd,30.7,MF,Attacking Midfield,MF_2,0.8534860754349671,40000000.0,,,deep_lying_playmaker,Luka Modrić
-Kevin Stöger,Gladbach,31.8,MF,Attacking Midfield,MF_2,0.8414846167970936,3000000.0,,,deep_lying_playmaker,Luka Modrić
-Enzo Fernández,Chelsea,24.4,MF,Central Midfield,MF_2,0.7974219377356373,85000000.0,,,deep_lying_playmaker,Luka Modrić
-Martin Ødegaard,Arsenal,26.5,MF,Attacking Midfield,MF_2,0.7904481043555331,75000000.0,,,deep_lying_playmaker,Luka Modrić
-Christian Eriksen,Manchester Utd,33.3,MF,Attacking Midfield,MF_2,0.7874459819161336,3000000.0,,,deep_lying_playmaker,Luka Modrić
-Kevin De Bruyne,Manchester City,33.9,MF,Attacking Midfield,MF_2,0.7845384351478912,15000000.0,,,deep_lying_playmaker,Luka Modrić
-James Maddison,Tottenham,28.5,MF,Attacking Midfield,MF_2,0.7665846906170216,30000000.0,,,deep_lying_playmaker,Luka Modrić
-Soungoutou Magassa,Monaco,21.6,MF,Defensive Midfield,MF_1,0.8394808594278277,17000000.0,,,ball_winning_midfielder,Hamzat Ojediran
-Tyler Adams,Bournemouth,26.3,MF,Defensive Midfield,MF_1,0.7848742209519567,25000000.0,,,ball_winning_midfielder,Hamzat Ojediran
-Amadou Onana,Aston Villa,23.8,MF,Defensive Midfield,MF_1,0.7802760339068768,42000000.0,,,ball_winning_midfielder,Hamzat Ojediran
-Mikel Jauregizar,Athletic Club,21.5,MF,Central Midfield,MF_1,0.7768653550577742,800000.0,9232587.0,-8432587.0,ball_winning_midfielder,Hamzat Ojediran
-Cristian Cásseres Jr.,Toulouse,25.4,MF,Central Midfield,MF_1,0.7492526498916812,7000000.0,,,ball_winning_midfielder,Hamzat Ojediran
-Idrissa Gana Gueye,Everton,35.7,MF,Defensive Midfield,MF_1,0.7400734405182697,1000000.0,,,ball_winning_midfielder,Hamzat Ojediran
-Moisés Caicedo,Chelsea,23.6,MF,Defensive Midfield,MF_1,0.7255743605033447,110000000.0,19540132.0,90459868.0,ball_winning_midfielder,Hamzat Ojediran
-Mario Lemina,Wolves,31.7,MF,Defensive Midfield,MF_1,0.7074934017764284,6000000.0,1870384.6,4129615.4,ball_winning_midfielder,Hamzat Ojediran
-Lucien Agoume,Sevilla,23.3,MF,Defensive Midfield,MF_1,0.7064994201326292,6000000.0,,,ball_winning_midfielder,Hamzat Ojediran
-Tim Iroegbunam,Everton,21.9,MF,Central Midfield,MF_1,0.7040502322918919,12000000.0,,,ball_winning_midfielder,Hamzat Ojediran
+Ermedin Demirović,Stuttgart,27.2,FW,Centre-Forward,Poacher,0.9637753179841775,22000000.0,,,high_profile_attacker,Erling Haaland
+Moise Kean,Fiorentina,25.3,FW,Centre-Forward,Poacher,0.9563609497946259,45000000.0,,,high_profile_attacker,Erling Haaland
+Myron Boadu,Bochum,24.4,FW,Centre-Forward,Poacher,0.9548360610716731,5000000.0,,,high_profile_attacker,Erling Haaland
+Yoane Wissa,Brentford,28.7,FW,Centre-Forward,Poacher,0.9468653537664753,28000000.0,,,high_profile_attacker,Erling Haaland
+Ante Budimir,Osasuna,33.9,FW,Centre-Forward,Poacher,0.9207568920791146,3000000.0,5742251.5,-2742251.5,high_profile_attacker,Erling Haaland
+Jean-Philippe Mateta,Crystal Palace,27.9,FW,Centre-Forward,Poacher,0.9176254608449107,40000000.0,,,high_profile_attacker,Erling Haaland
+Serhou Guirassy,Dortmund,29.2,FW,Centre-Forward,Poacher,0.9136772806693946,40000000.0,,,high_profile_attacker,Erling Haaland
+Dušan Vlahović,Juventus,25.3,FW,Centre-Forward,Poacher,0.9026616815210311,35000000.0,,,high_profile_attacker,Erling Haaland
+Robert Lewandowski,Barcelona,36.8,FW,Centre-Forward,Poacher,0.902277657359904,15000000.0,,,high_profile_attacker,Erling Haaland
+Cristhian Stuani,Girona,38.6,FW,Centre-Forward,Poacher,0.900677406898754,900000.0,2170903.2,-1270903.2000000002,high_profile_attacker,Erling Haaland
+Hakan Çalhanoğlu,Inter,31.3,MF,Defensive Midfield,Elite Playmaker (True #10),0.9494843711380933,22000000.0,,,deep_lying_playmaker,Luka Modrić
+Thiago Almada,Lyon,24.1,MF,Left Winger,Elite Playmaker (True #10),0.8730778469000761,20000000.0,,,deep_lying_playmaker,Luka Modrić
+Nadiem Amiri,Mainz 05,28.6,MF,Central Midfield,Elite Playmaker (True #10),0.8726061363558306,17000000.0,,,deep_lying_playmaker,Luka Modrić
+Bruno Fernandes,Manchester Utd,30.7,MF,Attacking Midfield,Elite Playmaker (True #10),0.8534860754349671,40000000.0,,,deep_lying_playmaker,Luka Modrić
+Kevin Stöger,Gladbach,31.8,MF,Attacking Midfield,Elite Playmaker (True #10),0.8414846167970936,3000000.0,,,deep_lying_playmaker,Luka Modrić
+Enzo Fernández,Chelsea,24.4,MF,Central Midfield,Elite Playmaker (True #10),0.7974219377356373,85000000.0,,,deep_lying_playmaker,Luka Modrić
+Martin Ødegaard,Arsenal,26.5,MF,Attacking Midfield,Elite Playmaker (True #10),0.7904481043555331,75000000.0,,,deep_lying_playmaker,Luka Modrić
+Christian Eriksen,Manchester Utd,33.3,MF,Attacking Midfield,Elite Playmaker (True #10),0.7874459819161336,3000000.0,,,deep_lying_playmaker,Luka Modrić
+Kevin De Bruyne,Manchester City,33.9,MF,Attacking Midfield,Elite Playmaker (True #10),0.7845384351478912,15000000.0,,,deep_lying_playmaker,Luka Modrić
+James Maddison,Tottenham,28.5,MF,Attacking Midfield,Elite Playmaker (True #10),0.7665846906170216,30000000.0,,,deep_lying_playmaker,Luka Modrić
+Soungoutou Magassa,Monaco,21.6,MF,Defensive Midfield,Defensive MF,0.8394808594278277,17000000.0,,,ball_winning_midfielder,Hamzat Ojediran
+Tyler Adams,Bournemouth,26.3,MF,Defensive Midfield,Defensive MF,0.7848742209519567,25000000.0,,,ball_winning_midfielder,Hamzat Ojediran
+Amadou Onana,Aston Villa,23.8,MF,Defensive Midfield,Defensive MF,0.7802760339068768,42000000.0,,,ball_winning_midfielder,Hamzat Ojediran
+Mikel Jauregizar,Athletic Club,21.5,MF,Central Midfield,Defensive MF,0.7768653550577742,800000.0,9232587.0,-8432587.0,ball_winning_midfielder,Hamzat Ojediran
+Cristian Cásseres Jr.,Toulouse,25.4,MF,Central Midfield,Defensive MF,0.7492526498916812,7000000.0,,,ball_winning_midfielder,Hamzat Ojediran
+Idrissa Gana Gueye,Everton,35.7,MF,Defensive Midfield,Defensive MF,0.7400734405182697,1000000.0,,,ball_winning_midfielder,Hamzat Ojediran
+Moisés Caicedo,Chelsea,23.6,MF,Defensive Midfield,Defensive MF,0.7255743605033447,110000000.0,19540132.0,90459868.0,ball_winning_midfielder,Hamzat Ojediran
+Mario Lemina,Wolves,31.7,MF,Defensive Midfield,Defensive MF,0.7074934017764284,6000000.0,1870384.6,4129615.4,ball_winning_midfielder,Hamzat Ojediran
+Lucien Agoume,Sevilla,23.3,MF,Defensive Midfield,Defensive MF,0.7064994201326292,6000000.0,,,ball_winning_midfielder,Hamzat Ojediran
+Tim Iroegbunam,Everton,21.9,MF,Central Midfield,Defensive MF,0.7040502322918919,12000000.0,,,ball_winning_midfielder,Hamzat Ojediran
